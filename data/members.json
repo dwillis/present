@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T12:13:03.846975+00:00",
+  "updated_at": "2026-12-04T18:37:31.328073+00:00",
   "congress": 119,
   "session": 2,
-  "latest_vote_number": 338,
+  "latest_vote_number": 339,
   "members": {
     "M001235": {
       "name": "Moore, Riley M.",
@@ -10,11 +10,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -24,11 +24,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -38,11 +38,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -52,11 +52,11 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -66,12 +66,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "F000471": {
@@ -80,11 +80,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -94,11 +94,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -108,11 +108,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -122,11 +122,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -136,11 +136,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -150,12 +150,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S000510": {
@@ -164,12 +164,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001160": {
@@ -178,12 +178,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001245": {
@@ -192,12 +192,12 @@
       "district": 18,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "V000139": {
@@ -206,11 +206,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -220,12 +220,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "V000138": {
@@ -234,12 +234,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001230": {
@@ -248,12 +248,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000621": {
@@ -262,12 +262,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001239": {
@@ -276,11 +276,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -290,11 +290,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -304,12 +304,12 @@
       "district": 32,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000603": {
@@ -318,11 +318,11 @@
       "district": 26,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -332,11 +332,11 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -346,11 +346,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -360,11 +360,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -374,12 +374,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001224": {
@@ -388,11 +388,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -402,12 +402,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "O000175": {
@@ -416,11 +416,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -430,11 +430,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -444,11 +444,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -458,11 +458,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -472,11 +472,11 @@
       "district": 38,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -486,11 +486,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -500,11 +500,11 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -514,12 +514,12 @@
       "district": 30,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001131": {
@@ -528,12 +528,12 @@
       "district": 35,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001318": {
@@ -542,11 +542,11 @@
       "district": 0,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Nay"
       }
     },
@@ -556,11 +556,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -570,11 +570,11 @@
       "district": 24,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -584,11 +584,11 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -598,11 +598,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -612,12 +612,12 @@
       "district": 22,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T15:02:00-05:00",
-        "vote_number": 336,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HRES 1679 \u2014 Passed",
-        "position": "Aye"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Yea"
       }
     },
     "M001213": {
@@ -626,11 +626,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -640,11 +640,11 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -654,11 +654,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -668,11 +668,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -682,12 +682,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001118": {
@@ -696,11 +696,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -710,12 +710,12 @@
       "district": 29,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000614": {
@@ -724,11 +724,11 @@
       "district": 21,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -738,12 +738,12 @@
       "district": 16,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "F000468": {
@@ -752,12 +752,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000589": {
@@ -766,11 +766,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -780,11 +780,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -794,11 +794,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -808,11 +808,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -822,11 +822,11 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -836,11 +836,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -850,11 +850,11 @@
       "district": 27,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -864,11 +864,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -878,12 +878,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "A000375": {
@@ -892,11 +892,11 @@
       "district": 19,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -920,11 +920,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -934,11 +934,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -962,12 +962,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001291": {
@@ -976,11 +976,11 @@
       "district": 36,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -990,11 +990,11 @@
       "district": 33,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1004,11 +1004,11 @@
       "district": 25,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1018,12 +1018,12 @@
       "district": 20,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "W000814": {
@@ -1032,11 +1032,11 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1046,12 +1046,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "W000804": {
@@ -1060,11 +1060,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1074,11 +1074,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1088,11 +1088,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1102,11 +1102,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1130,11 +1130,11 @@
       "district": 17,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1144,12 +1144,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001063": {
@@ -1158,11 +1158,11 @@
       "district": 28,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1172,11 +1172,11 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1186,12 +1186,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001051": {
@@ -1200,11 +1200,11 @@
       "district": 31,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1214,12 +1214,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C000537": {
@@ -1228,12 +1228,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "D000399": {
@@ -1242,12 +1242,12 @@
       "district": 37,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000493": {
@@ -1256,11 +1256,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1270,11 +1270,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1284,12 +1284,12 @@
       "district": 19,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001231": {
@@ -1298,12 +1298,12 @@
       "district": 22,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001230": {
@@ -1312,11 +1312,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1326,12 +1326,12 @@
       "district": 16,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001103": {
@@ -1354,12 +1354,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001327": {
@@ -1368,12 +1368,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T15:02:00-05:00",
-        "vote_number": 336,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HRES 1679 \u2014 Passed",
-        "position": "Aye"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Yea"
       }
     },
     "B001326": {
@@ -1382,12 +1382,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001325": {
@@ -1396,11 +1396,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1410,11 +1410,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1424,12 +1424,12 @@
       "district": 26,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "A000380": {
@@ -1438,12 +1438,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001223": {
@@ -1452,12 +1452,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001226": {
@@ -1466,12 +1466,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001222": {
@@ -1494,12 +1494,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000602": {
@@ -1508,12 +1508,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000599": {
@@ -1522,11 +1522,11 @@
       "district": 17,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1536,11 +1536,11 @@
       "district": 23,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1550,12 +1550,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001094": {
@@ -1564,12 +1564,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000599": {
@@ -1578,12 +1578,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "D000530": {
@@ -1592,12 +1592,12 @@
       "district": 17,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001317": {
@@ -1606,11 +1606,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1620,12 +1620,12 @@
       "district": 18,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001126": {
@@ -1634,11 +1634,11 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1648,12 +1648,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000486": {
@@ -1662,12 +1662,12 @@
       "district": 15,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M000317": {
@@ -1676,11 +1676,11 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1690,11 +1690,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1718,11 +1718,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1732,11 +1732,11 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1746,11 +1746,11 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1760,11 +1760,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1774,12 +1774,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "D000631": {
@@ -1788,12 +1788,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "O000172": {
@@ -1802,12 +1802,12 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001206": {
@@ -1816,12 +1816,12 @@
       "district": 25,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001205": {
@@ -1830,12 +1830,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001306": {
@@ -1844,11 +1844,11 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1858,11 +1858,11 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1872,11 +1872,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1886,11 +1886,11 @@
       "district": 24,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1900,12 +1900,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "E000296": {
@@ -1914,12 +1914,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "D000626": {
@@ -1928,11 +1928,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1942,12 +1942,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001196": {
@@ -1956,11 +1956,11 @@
       "district": 21,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1970,11 +1970,11 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1984,11 +1984,11 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -1998,12 +1998,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "J000294": {
@@ -2012,12 +2012,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001278": {
@@ -2026,12 +2026,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000566": {
@@ -2040,11 +2040,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2054,11 +2054,11 @@
       "district": 16,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2068,11 +2068,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2082,12 +2082,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000467": {
@@ -2096,11 +2096,11 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2110,12 +2110,12 @@
       "district": 20,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "V000081": {
@@ -2138,12 +2138,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000491": {
@@ -2152,11 +2152,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2166,11 +2166,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2180,11 +2180,11 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2194,11 +2194,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2208,12 +2208,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001246": {
@@ -2222,12 +2222,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "P000621": {
@@ -2236,12 +2236,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "O000177": {
@@ -2250,11 +2250,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2264,11 +2264,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2278,11 +2278,11 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2292,12 +2292,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "K000405": {
@@ -2306,11 +2306,11 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2334,11 +2334,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2348,11 +2348,11 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2362,12 +2362,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000602": {
@@ -2376,11 +2376,11 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2390,11 +2390,11 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2404,11 +2404,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2418,12 +2418,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-01T18:00:00-05:00",
-        "vote_number": 333,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001324": {
@@ -2432,12 +2432,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001229": {
@@ -2446,12 +2446,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "V000136": {
@@ -2460,12 +2460,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000488": {
@@ -2474,12 +2474,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001226": {
@@ -2488,12 +2488,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000598": {
@@ -2502,11 +2502,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2516,11 +2516,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2530,11 +2530,11 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2544,12 +2544,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "E000235": {
@@ -2558,11 +2558,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2572,11 +2572,11 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2586,11 +2586,11 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2600,11 +2600,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2614,11 +2614,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2628,11 +2628,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2642,11 +2642,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2656,12 +2656,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000305": {
@@ -2670,12 +2670,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000273": {
@@ -2684,12 +2684,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000597": {
@@ -2698,11 +2698,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2712,11 +2712,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2726,11 +2726,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2740,11 +2740,11 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2754,11 +2754,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2768,12 +2768,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000591": {
@@ -2782,11 +2782,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2796,11 +2796,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2810,12 +2810,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001119": {
@@ -2824,12 +2824,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000481": {
@@ -2838,12 +2838,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001215": {
@@ -2852,11 +2852,11 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2866,11 +2866,11 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2880,12 +2880,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001298": {
@@ -2894,11 +2894,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2908,11 +2908,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2922,12 +2922,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000603": {
@@ -2936,11 +2936,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2950,11 +2950,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2964,11 +2964,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -2978,12 +2978,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "A000370": {
@@ -2992,12 +2992,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001188": {
@@ -3006,12 +3006,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001066": {
@@ -3020,12 +3020,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001067": {
@@ -3034,11 +3034,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3048,11 +3048,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3062,11 +3062,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3076,11 +3076,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3090,11 +3090,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3104,12 +3104,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "P000034": {
@@ -3118,12 +3118,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001137": {
@@ -3132,12 +3132,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000193": {
@@ -3146,12 +3146,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S000522": {
@@ -3160,11 +3160,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3174,11 +3174,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3188,12 +3188,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000546": {
@@ -3202,11 +3202,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3216,12 +3216,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001328": {
@@ -3230,12 +3230,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "F000485": {
@@ -3244,11 +3244,11 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3258,11 +3258,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3272,11 +3272,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3286,12 +3286,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001237": {
@@ -3300,12 +3300,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001233": {
@@ -3314,11 +3314,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3328,12 +3328,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "E000301": {
@@ -3342,12 +3342,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001321": {
@@ -3356,11 +3356,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3370,12 +3370,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001225": {
@@ -3384,12 +3384,12 @@
       "district": 17,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001221": {
@@ -3398,11 +3398,11 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3412,12 +3412,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "N000193": {
@@ -3426,11 +3426,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3454,12 +3454,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001218": {
@@ -3468,11 +3468,11 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3482,12 +3482,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "I000058": {
@@ -3496,12 +3496,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001093": {
@@ -3510,11 +3510,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3524,11 +3524,11 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3538,12 +3538,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "Y000067": {
@@ -3552,11 +3552,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3566,12 +3566,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000595": {
@@ -3580,11 +3580,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3594,11 +3594,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3608,11 +3608,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3622,11 +3622,11 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3636,11 +3636,11 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3650,11 +3650,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3664,11 +3664,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3678,11 +3678,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3692,11 +3692,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3706,11 +3706,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3720,12 +3720,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000592": {
@@ -3734,11 +3734,11 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3748,11 +3748,11 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-01T17:53:00-05:00",
-        "vote_number": 332,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Nay"
       }
     },
@@ -3762,12 +3762,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "D000629": {
@@ -3776,12 +3776,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001307": {
@@ -3790,11 +3790,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3804,12 +3804,12 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001117": {
@@ -3818,12 +3818,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000586": {
@@ -3832,12 +3832,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "F000469": {
@@ -3846,11 +3846,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3860,12 +3860,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "E000298": {
@@ -3874,11 +3874,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3888,11 +3888,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3902,12 +3902,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "J000299": {
@@ -3916,11 +3916,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3930,11 +3930,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3944,12 +3944,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001108": {
@@ -3972,11 +3972,11 @@
       "district": 16,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -3986,12 +3986,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001194": {
@@ -4000,11 +4000,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4014,12 +4014,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001295": {
@@ -4028,11 +4028,11 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4042,11 +4042,11 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4056,11 +4056,11 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4070,12 +4070,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001282": {
@@ -4084,11 +4084,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4098,12 +4098,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001184": {
@@ -4112,11 +4112,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4126,11 +4126,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4140,11 +4140,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4154,11 +4154,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4168,12 +4168,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001189": {
@@ -4182,11 +4182,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4196,11 +4196,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4210,12 +4210,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "P000597": {
@@ -4224,12 +4224,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000558": {
@@ -4238,11 +4238,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4252,11 +4252,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4266,12 +4266,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001072": {
@@ -4280,12 +4280,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "K000385": {
@@ -4294,12 +4294,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001148": {
@@ -4308,11 +4308,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4322,12 +4322,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M000312": {
@@ -4336,12 +4336,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "D000096": {
@@ -4350,12 +4350,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000395": {
@@ -4364,11 +4364,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4378,12 +4378,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M000687": {
@@ -4392,12 +4392,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001055": {
@@ -4406,11 +4406,11 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4420,12 +4420,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "F000110": {
@@ -4434,12 +4434,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H000874": {
@@ -4448,12 +4448,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "P000622": {
@@ -4462,11 +4462,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4476,11 +4476,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4490,12 +4490,12 @@
       "district": 27,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000491": {
@@ -4504,12 +4504,12 @@
       "district": 45,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000620": {
@@ -4518,12 +4518,12 @@
       "district": 29,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001241": {
@@ -4532,11 +4532,11 @@
       "district": 47,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4546,12 +4546,12 @@
       "district": 0,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "J000311": {
@@ -4560,11 +4560,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4574,11 +4574,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4588,11 +4588,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4602,12 +4602,12 @@
       "district": 30,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "E000300": {
@@ -4616,11 +4616,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4630,11 +4630,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4644,11 +4644,11 @@
       "district": 20,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4658,12 +4658,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001217": {
@@ -4672,11 +4672,11 @@
       "district": 23,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4700,11 +4700,11 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4714,11 +4714,11 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4728,12 +4728,12 @@
       "district": 37,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000598": {
@@ -4742,11 +4742,11 @@
       "district": 42,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4756,12 +4756,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001314": {
@@ -4770,11 +4770,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4784,11 +4784,11 @@
       "district": 23,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4798,11 +4798,11 @@
       "district": 40,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4812,12 +4812,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S000168": {
@@ -4840,12 +4840,12 @@
       "district": 51,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000593": {
@@ -4868,11 +4868,11 @@
       "district": 18,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4896,11 +4896,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4910,11 +4910,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -4938,12 +4938,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001121": {
@@ -4966,12 +4966,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000593": {
@@ -4980,12 +4980,12 @@
       "district": 49,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001123": {
@@ -4994,26 +4994,12 @@
       "district": 31,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
-      }
-    },
-    "G000585": {
-      "name": "Gomez, Jimmy",
-      "state": "California",
-      "district": 34,
-      "party": "D",
-      "last_vote": {
-        "date": "2026-11-18T12:54:00-05:00",
-        "vote_number": 326,
-        "congress": 119,
-        "session": 2,
-        "description": "HR 9640 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001199": {
@@ -5022,11 +5008,11 @@
       "district": 21,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5036,11 +5022,11 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5050,11 +5036,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5092,12 +5078,12 @@
       "district": 44,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001112": {
@@ -5106,11 +5092,11 @@
       "district": 24,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5120,11 +5106,11 @@
       "district": 19,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5134,12 +5120,12 @@
       "district": 17,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001103": {
@@ -5148,11 +5134,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5162,11 +5148,11 @@
       "district": 35,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5176,12 +5162,12 @@
       "district": 36,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "A000371": {
@@ -5190,12 +5176,12 @@
       "district": 33,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "F000462": {
@@ -5204,12 +5190,12 @@
       "district": 22,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "P000608": {
@@ -5218,12 +5204,12 @@
       "district": 50,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "V000130": {
@@ -5232,12 +5218,12 @@
       "district": 52,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000472": {
@@ -5246,12 +5232,12 @@
       "district": 39,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "R000599": {
@@ -5260,12 +5246,12 @@
       "district": 25,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001285": {
@@ -5274,12 +5260,12 @@
       "district": 26,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "V000129": {
@@ -5288,11 +5274,11 @@
       "district": 22,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5302,12 +5288,12 @@
       "district": 28,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "W000808": {
@@ -5316,12 +5302,12 @@
       "district": 24,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "W000806": {
@@ -5330,11 +5316,11 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5344,12 +5330,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001260": {
@@ -5358,11 +5344,11 @@
       "district": 16,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5372,12 +5358,12 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001257": {
@@ -5386,11 +5372,11 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5400,12 +5386,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001047": {
@@ -5428,12 +5414,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S000344": {
@@ -5442,11 +5428,11 @@
       "district": 32,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5456,12 +5442,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "W000187": {
@@ -5470,12 +5456,12 @@
       "district": 43,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B000490": {
@@ -5484,12 +5470,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "N000147": {
@@ -5512,12 +5498,12 @@
       "district": 25,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "C001059": {
@@ -5526,11 +5512,11 @@
       "district": 21,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5540,11 +5526,11 @@
       "district": 26,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5554,11 +5540,11 @@
       "district": 38,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5568,11 +5554,11 @@
       "district": 48,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5582,11 +5568,11 @@
       "district": 41,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5596,12 +5582,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000397": {
@@ -5610,11 +5596,11 @@
       "district": 18,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5624,12 +5610,12 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000607": {
@@ -5638,11 +5624,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5652,12 +5638,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001231": {
@@ -5666,12 +5652,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "L000607": {
@@ -5680,12 +5666,12 @@
       "district": 16,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "H001098": {
@@ -5694,11 +5680,11 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:08:00-05:00",
-        "vote_number": 337,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 5267 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5708,11 +5694,11 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5722,12 +5708,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001323": {
@@ -5736,11 +5722,11 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5750,12 +5736,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001220": {
@@ -5764,11 +5750,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5778,12 +5764,12 @@
       "district": 15,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "K000401": {
@@ -5792,11 +5778,11 @@
       "district": 3,
       "party": "I",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5806,11 +5792,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5820,11 +5806,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5834,11 +5820,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5848,11 +5834,11 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5862,12 +5848,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "B001302": {
@@ -5876,11 +5862,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5890,12 +5876,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "W000821": {
@@ -5904,11 +5890,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5918,11 +5904,11 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5939,11 +5925,11 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5953,11 +5939,11 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -5967,12 +5953,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "G000559": {
@@ -5981,12 +5967,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "S001183": {
@@ -5995,11 +5981,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6009,11 +5995,11 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6023,11 +6009,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6037,11 +6023,11 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6051,12 +6037,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "M001177": {
@@ -6065,11 +6051,11 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6079,11 +6065,11 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6093,12 +6079,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
-        "position": "Yea"
+        "description": "HR 3495 \u2014 Passed",
+        "position": "Nay"
       }
     },
     "T000460": {
@@ -6107,11 +6093,11 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6121,11 +6107,11 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     },
@@ -6135,11 +6121,11 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-02T16:17:00-05:00",
-        "vote_number": 338,
+        "date": "2026-12-03T10:11:00-05:00",
+        "vote_number": 339,
         "congress": 119,
         "session": 2,
-        "description": "HR 4382 \u2014 Passed",
+        "description": "HR 3495 \u2014 Passed",
         "position": "Yea"
       }
     }
