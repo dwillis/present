@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T00:30:40.807193+00:00",
+  "updated_at": "2026-12-11T03:00:18.047433+00:00",
   "congress": 119,
   "session": 2,
-  "latest_vote_number": 346,
+  "latest_vote_number": 354,
   "members": {
     "T000493": {
       "name": "Tedford, Mark",
@@ -10,12 +10,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000831": {
@@ -24,12 +24,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000138": {
@@ -38,8 +38,8 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -52,12 +52,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "R000621": {
@@ -66,12 +66,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001239": {
@@ -80,12 +80,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001235": {
@@ -94,12 +94,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000403": {
@@ -108,12 +108,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000310": {
@@ -122,8 +122,8 @@
       "district": 32,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -136,12 +136,12 @@
       "district": 26,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001322": {
@@ -150,12 +150,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000829": {
@@ -164,12 +164,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001228": {
@@ -178,12 +178,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001227": {
@@ -192,12 +192,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000135": {
@@ -206,12 +206,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000600": {
@@ -220,8 +220,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -234,12 +234,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001095": {
@@ -248,12 +248,12 @@
       "district": 38,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001096": {
@@ -262,12 +262,12 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001130": {
@@ -276,12 +276,12 @@
       "district": 30,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001131": {
@@ -290,12 +290,12 @@
       "district": 35,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001318": {
@@ -304,12 +304,12 @@
       "district": 0,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000134": {
@@ -318,12 +318,12 @@
       "district": 24,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001159": {
@@ -332,8 +332,8 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -346,12 +346,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "N000026": {
@@ -360,12 +360,12 @@
       "district": 22,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001213": {
@@ -374,12 +374,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000471": {
@@ -388,12 +388,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000165": {
@@ -402,12 +402,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001205": {
@@ -416,12 +416,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001213": {
@@ -430,12 +430,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001216": {
@@ -444,8 +444,8 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -458,12 +458,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000587": {
@@ -472,12 +472,12 @@
       "district": 29,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001115": {
@@ -486,12 +486,12 @@
       "district": 27,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000298": {
@@ -500,12 +500,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "G000581": {
@@ -514,8 +514,8 @@
       "district": 34,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -528,12 +528,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "N000189": {
@@ -542,12 +542,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000610": {
@@ -570,12 +570,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001291": {
@@ -584,12 +584,12 @@
       "district": 36,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000607": {
@@ -598,12 +598,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000131": {
@@ -612,12 +612,12 @@
       "district": 33,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "W000816": {
@@ -626,12 +626,12 @@
       "district": 25,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000617": {
@@ -640,8 +640,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -654,12 +654,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000568": {
@@ -668,12 +668,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S000510": {
@@ -682,12 +682,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S000185": {
@@ -696,12 +696,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001160": {
@@ -710,12 +710,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001063": {
@@ -724,8 +724,8 @@
       "district": 28,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -738,12 +738,12 @@
       "district": 31,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000560": {
@@ -752,12 +752,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000399": {
@@ -766,12 +766,12 @@
       "district": 37,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001245": {
@@ -780,12 +780,12 @@
       "district": 18,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000139": {
@@ -794,12 +794,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000490": {
@@ -808,12 +808,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000622": {
@@ -822,8 +822,8 @@
       "district": 19,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -836,12 +836,12 @@
       "district": 22,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001230": {
@@ -850,12 +850,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000606": {
@@ -864,12 +864,12 @@
       "district": 16,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "H001103": {
@@ -892,12 +892,12 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000635": {
@@ -906,12 +906,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001327": {
@@ -920,12 +920,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001326": {
@@ -934,8 +934,8 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -948,12 +948,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000619": {
@@ -962,12 +962,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000402": {
@@ -976,12 +976,12 @@
       "district": 26,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "A000380": {
@@ -990,12 +990,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S001223": {
@@ -1004,8 +1004,8 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1018,12 +1018,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001226": {
@@ -1032,12 +1032,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "O000175": {
@@ -1046,12 +1046,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001224": {
@@ -1060,12 +1060,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001222": {
@@ -1074,12 +1074,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001223": {
@@ -1088,12 +1088,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000603": {
@@ -1102,12 +1102,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000602": {
@@ -1116,12 +1116,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000599": {
@@ -1130,12 +1130,12 @@
       "district": 17,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000600": {
@@ -1144,12 +1144,12 @@
       "district": 23,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000601": {
@@ -1158,12 +1158,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "H001094": {
@@ -1172,8 +1172,8 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1186,12 +1186,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000478": {
@@ -1200,12 +1200,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000530": {
@@ -1214,12 +1214,12 @@
       "district": 17,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000594": {
@@ -1228,12 +1228,12 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001317": {
@@ -1242,12 +1242,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000579": {
@@ -1256,8 +1256,8 @@
       "district": 18,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1270,12 +1270,12 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001313": {
@@ -1284,12 +1284,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "E000071": {
@@ -1298,12 +1298,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000486": {
@@ -1312,12 +1312,12 @@
       "district": 15,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "P000048": {
@@ -1326,12 +1326,12 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M000317": {
@@ -1340,12 +1340,12 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M000194": {
@@ -1354,8 +1354,8 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1368,12 +1368,12 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001086": {
@@ -1382,12 +1382,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000246": {
@@ -1396,12 +1396,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B000740": {
@@ -1410,12 +1410,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B000668": {
@@ -1424,12 +1424,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000614": {
@@ -1438,12 +1438,12 @@
       "district": 21,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T15:55:00-05:00",
+        "vote_number": 353,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "No"
       }
     },
     "E000299": {
@@ -1452,12 +1452,12 @@
       "district": 16,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000468": {
@@ -1466,8 +1466,8 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1480,12 +1480,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001120": {
@@ -1494,12 +1494,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000612": {
@@ -1508,8 +1508,8 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1522,12 +1522,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000301": {
@@ -1536,12 +1536,12 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000480": {
@@ -1550,12 +1550,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000610": {
@@ -1564,12 +1564,12 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000302": {
@@ -1578,12 +1578,12 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001204": {
@@ -1592,12 +1592,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001085": {
@@ -1606,8 +1606,8 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1620,12 +1620,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "O000172": {
@@ -1634,8 +1634,8 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1648,12 +1648,12 @@
       "district": 25,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S001205": {
@@ -1662,12 +1662,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001306": {
@@ -1676,12 +1676,12 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "N000190": {
@@ -1690,12 +1690,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "A000375": {
@@ -1704,12 +1704,12 @@
       "district": 19,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000392": {
@@ -1718,12 +1718,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001199": {
@@ -1732,12 +1732,12 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000466": {
@@ -1746,8 +1746,8 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1760,12 +1760,12 @@
       "district": 24,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "E000297": {
@@ -1774,12 +1774,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "E000296": {
@@ -1788,12 +1788,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000626": {
@@ -1802,8 +1802,8 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1816,8 +1816,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -1830,12 +1830,12 @@
       "district": 21,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001091": {
@@ -1844,12 +1844,12 @@
       "district": 20,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "W000814": {
@@ -1858,12 +1858,12 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000605": {
@@ -1872,12 +1872,12 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000295": {
@@ -1886,11 +1886,11 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:42:00-05:00",
-        "vote_number": 345,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
-        "description": "Failed",
+        "description": "Passed",
         "position": "Nay"
       }
     },
@@ -1900,12 +1900,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "J000294": {
@@ -1914,12 +1914,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001188": {
@@ -1928,12 +1928,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001278": {
@@ -1942,12 +1942,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000566": {
@@ -1956,12 +1956,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000616": {
@@ -1970,12 +1970,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000459": {
@@ -1984,12 +1984,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000376": {
@@ -1998,12 +1998,12 @@
       "district": 16,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001068": {
@@ -2012,8 +2012,8 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2026,12 +2026,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001067": {
@@ -2040,12 +2040,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "T000467": {
@@ -2054,12 +2054,12 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000469": {
@@ -2068,12 +2068,12 @@
       "district": 20,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S000250": {
@@ -2082,12 +2082,12 @@
       "district": 17,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "V000081": {
@@ -2096,12 +2096,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:35:00-05:00",
-        "vote_number": 344,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "N000002": {
@@ -2110,12 +2110,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000491": {
@@ -2124,12 +2124,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001157": {
@@ -2138,12 +2138,12 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000553": {
@@ -2152,12 +2152,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001053": {
@@ -2166,12 +2166,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000463": {
@@ -2180,12 +2180,12 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000795": {
@@ -2194,12 +2194,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C000537": {
@@ -2208,8 +2208,8 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2222,8 +2222,8 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2236,12 +2236,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "P000621": {
@@ -2250,12 +2250,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "O000177": {
@@ -2264,12 +2264,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "O000176": {
@@ -2278,8 +2278,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2292,12 +2292,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001237": {
@@ -2306,8 +2306,8 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2320,12 +2320,12 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001234": {
@@ -2334,8 +2334,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2348,12 +2348,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:42:00-05:00",
-        "vote_number": 345,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
-        "description": "Failed",
-        "position": "Nay"
+        "description": "Passed",
+        "position": "Yea"
       }
     },
     "K000405": {
@@ -2362,12 +2362,12 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000404": {
@@ -2390,12 +2390,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001101": {
@@ -2404,12 +2404,12 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000604": {
@@ -2418,8 +2418,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2432,8 +2432,8 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2446,12 +2446,12 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "E000301": {
@@ -2460,12 +2460,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000634": {
@@ -2474,12 +2474,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001136": {
@@ -2488,8 +2488,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2502,8 +2502,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2516,12 +2516,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T15:55:00-05:00",
+        "vote_number": 353,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Aye"
       }
     },
     "M001229": {
@@ -2530,12 +2530,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000136": {
@@ -2544,8 +2544,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2558,8 +2558,8 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2572,8 +2572,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2586,12 +2586,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000598": {
@@ -2600,12 +2600,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000398": {
@@ -2614,12 +2614,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000307": {
@@ -2628,12 +2628,12 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "I000058": {
@@ -2642,8 +2642,8 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2656,12 +2656,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "E000235": {
@@ -2670,12 +2670,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "E000246": {
@@ -2684,12 +2684,12 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000230": {
@@ -2698,8 +2698,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2712,12 +2712,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "A000379": {
@@ -2726,12 +2726,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000475": {
@@ -2740,12 +2740,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000474": {
@@ -2754,12 +2754,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001218": {
@@ -2768,8 +2768,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2782,12 +2782,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001136": {
@@ -2796,12 +2796,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000273": {
@@ -2810,8 +2810,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2824,12 +2824,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000470": {
@@ -2838,12 +2838,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "A000148": {
@@ -2852,12 +2852,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001210": {
@@ -2866,12 +2866,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000592": {
@@ -2880,8 +2880,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2894,8 +2894,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2908,12 +2908,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000614": {
@@ -2922,8 +2922,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2936,12 +2936,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001212": {
@@ -2950,12 +2950,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "O000173": {
@@ -2964,12 +2964,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001119": {
@@ -2978,8 +2978,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -2992,12 +2992,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S001215": {
@@ -3006,12 +3006,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T15:55:00-05:00",
+        "vote_number": 353,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Aye"
       }
     },
     "P000617": {
@@ -3020,12 +3020,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "T000482": {
@@ -3034,8 +3034,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3048,8 +3048,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3062,8 +3062,8 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3076,12 +3076,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001301": {
@@ -3090,12 +3090,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000606": {
@@ -3104,12 +3104,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "K000388": {
@@ -3118,12 +3118,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000822": {
@@ -3132,12 +3132,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "R000603": {
@@ -3146,12 +3146,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "Z000018": {
@@ -3160,12 +3160,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "E000294": {
@@ -3174,12 +3174,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000624": {
@@ -3188,12 +3188,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001194": {
@@ -3202,12 +3202,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001196": {
@@ -3216,8 +3216,8 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3230,8 +3230,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3244,12 +3244,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001101": {
@@ -3258,12 +3258,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "H001066": {
@@ -3272,8 +3272,8 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3286,12 +3286,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000812": {
@@ -3300,12 +3300,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001195": {
@@ -3314,12 +3314,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "A000369": {
@@ -3328,12 +3328,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001058": {
@@ -3342,12 +3342,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001052": {
@@ -3356,12 +3356,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000375": {
@@ -3370,8 +3370,8 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3384,12 +3384,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000798": {
@@ -3398,12 +3398,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000468": {
@@ -3412,8 +3412,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3426,12 +3426,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "P000034": {
@@ -3440,12 +3440,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001137": {
@@ -3454,12 +3454,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M000312": {
@@ -3468,12 +3468,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "T000193": {
@@ -3482,12 +3482,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S000522": {
@@ -3496,12 +3496,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "N000015": {
@@ -3510,12 +3510,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M000687": {
@@ -3524,12 +3524,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000450": {
@@ -3538,12 +3538,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001061": {
@@ -3552,8 +3552,8 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3566,8 +3566,8 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3580,12 +3580,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001143": {
@@ -3594,12 +3594,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "H000874": {
@@ -3608,12 +3608,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001328": {
@@ -3622,12 +3622,12 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000485": {
@@ -3636,12 +3636,12 @@
       "district": 14,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000622": {
@@ -3650,12 +3650,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000484": {
@@ -3664,12 +3664,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001229": {
@@ -3678,12 +3678,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001228": {
@@ -3692,12 +3692,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001238": {
@@ -3706,12 +3706,12 @@
       "district": 0,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001233": {
@@ -3720,12 +3720,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000311": {
@@ -3734,12 +3734,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001099": {
@@ -3748,12 +3748,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "T000487": {
@@ -3762,12 +3762,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S001225": {
@@ -3776,8 +3776,8 @@
       "district": 17,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3790,12 +3790,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "N000193": {
@@ -3804,12 +3804,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T15:55:00-05:00",
+        "vote_number": 353,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Aye"
       }
     },
     "M001219": {
@@ -3832,8 +3832,8 @@
       "district": 23,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3846,12 +3846,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001220": {
@@ -3860,8 +3860,8 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3874,12 +3874,12 @@
       "district": 7,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000596": {
@@ -3888,12 +3888,12 @@
       "district": 13,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000597": {
@@ -3902,12 +3902,12 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000309": {
@@ -3916,8 +3916,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3930,12 +3930,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000476": {
@@ -3944,12 +3944,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001129": {
@@ -3958,12 +3958,12 @@
       "district": 10,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001315": {
@@ -3972,8 +3972,8 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -3986,12 +3986,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "Y000067": {
@@ -4000,12 +4000,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001125": {
@@ -4014,8 +4014,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4028,12 +4028,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000788": {
@@ -4042,12 +4042,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S000929": {
@@ -4056,12 +4056,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S000168": {
@@ -4070,12 +4070,12 @@
       "district": 27,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001215": {
@@ -4084,12 +4084,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T15:55:00-05:00",
+        "vote_number": 353,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Aye"
       }
     },
     "M001214": {
@@ -4098,8 +4098,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4112,12 +4112,12 @@
       "district": 15,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M000871": {
@@ -4126,12 +4126,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001091": {
@@ -4140,12 +4140,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000593": {
@@ -4154,12 +4154,12 @@
       "district": 28,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000472": {
@@ -4168,12 +4168,12 @@
       "district": 18,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000446": {
@@ -4182,12 +4182,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000032": {
@@ -4210,12 +4210,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001039": {
@@ -4224,12 +4224,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T15:55:00-05:00",
+        "vote_number": 353,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Aye"
       }
     },
     "D000629": {
@@ -4238,12 +4238,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001307": {
@@ -4252,12 +4252,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "U000040": {
@@ -4266,8 +4266,8 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4280,12 +4280,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "G000586": {
@@ -4294,12 +4294,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000469": {
@@ -4308,12 +4308,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001208": {
@@ -4336,12 +4336,12 @@
       "district": 17,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001081": {
@@ -4350,12 +4350,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "E000298": {
@@ -4364,12 +4364,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000299": {
@@ -4378,12 +4378,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001077": {
@@ -4392,12 +4392,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000391": {
@@ -4406,12 +4406,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001199": {
@@ -4420,12 +4420,12 @@
       "district": 21,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001200": {
@@ -4434,8 +4434,8 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4448,12 +4448,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000628": {
@@ -4476,12 +4476,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000585": {
@@ -4490,12 +4490,12 @@
       "district": 16,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001295": {
@@ -4504,12 +4504,12 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "A000372": {
@@ -4518,12 +4518,12 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "L000583": {
@@ -4532,12 +4532,12 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001103": {
@@ -4546,12 +4546,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001282": {
@@ -4560,12 +4560,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001190": {
@@ -4574,8 +4574,8 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4588,8 +4588,8 @@
       "district": 22,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4602,8 +4602,8 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4616,12 +4616,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001189": {
@@ -4630,12 +4630,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000808": {
@@ -4658,12 +4658,12 @@
       "district": 11,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000288": {
@@ -4672,12 +4672,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001260": {
@@ -4686,12 +4686,12 @@
       "district": 16,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001066": {
@@ -4700,8 +4700,8 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4714,12 +4714,12 @@
       "district": 12,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "Q000023": {
@@ -4728,12 +4728,12 @@
       "district": 5,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "G000558": {
@@ -4742,12 +4742,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001176": {
@@ -4756,12 +4756,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "F000454": {
@@ -4770,8 +4770,8 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4784,12 +4784,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "K000385": {
@@ -4798,12 +4798,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S001148": {
@@ -4812,12 +4812,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001145": {
@@ -4826,12 +4826,12 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000096": {
@@ -4840,12 +4840,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "R000395": {
@@ -4854,12 +4854,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B000490": {
@@ -4868,8 +4868,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4896,8 +4896,8 @@
       "district": 25,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4910,12 +4910,12 @@
       "district": 26,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001055": {
@@ -4924,8 +4924,8 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4938,8 +4938,8 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -4952,12 +4952,12 @@
       "district": 14,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "G000607": {
@@ -4966,12 +4966,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000606": {
@@ -4980,12 +4980,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "W000830": {
@@ -4994,8 +4994,8 @@
       "district": 27,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5008,8 +5008,8 @@
       "district": 45,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5022,12 +5022,12 @@
       "district": 12,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:42:00-05:00",
-        "vote_number": 345,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
-        "description": "Failed",
-        "position": "Nay"
+        "description": "Passed",
+        "position": "Yea"
       }
     },
     "R000620": {
@@ -5036,12 +5036,12 @@
       "district": 29,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "M001241": {
@@ -5050,12 +5050,12 @@
       "district": 47,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000607": {
@@ -5064,8 +5064,8 @@
       "district": 16,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5078,12 +5078,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001098": {
@@ -5092,12 +5092,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000605": {
@@ -5106,8 +5106,8 @@
       "district": 13,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5120,12 +5120,12 @@
       "district": 30,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000481": {
@@ -5134,8 +5134,8 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5148,12 +5148,12 @@
       "district": 8,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001137": {
@@ -5162,12 +5162,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "A000381": {
@@ -5176,12 +5176,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "F000480": {
@@ -5190,12 +5190,12 @@
       "district": 20,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001220": {
@@ -5204,12 +5204,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000620": {
@@ -5218,8 +5218,8 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5232,12 +5232,12 @@
       "district": 15,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "K000401": {
@@ -5246,12 +5246,12 @@
       "district": 3,
       "party": "I",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000400": {
@@ -5260,12 +5260,12 @@
       "district": 37,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "G000598": {
@@ -5274,12 +5274,12 @@
       "district": 42,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001132": {
@@ -5288,12 +5288,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001133": {
@@ -5302,12 +5302,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "O000019": {
@@ -5316,12 +5316,12 @@
       "district": 23,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "K000397": {
@@ -5330,12 +5330,12 @@
       "district": 40,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001212": {
@@ -5344,12 +5344,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "J000305": {
@@ -5358,8 +5358,8 @@
       "district": 51,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5372,12 +5372,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "C001121": {
@@ -5386,12 +5386,12 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "N000191": {
@@ -5400,12 +5400,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000593": {
@@ -5414,12 +5414,12 @@
       "district": 49,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001123": {
@@ -5428,12 +5428,12 @@
       "district": 31,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "H001090": {
@@ -5442,8 +5442,8 @@
       "district": 9,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5456,8 +5456,8 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5484,12 +5484,12 @@
       "district": 44,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001112": {
@@ -5498,8 +5498,8 @@
       "district": 24,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5512,12 +5512,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000613": {
@@ -5526,8 +5526,8 @@
       "district": 19,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5540,12 +5540,12 @@
       "district": 17,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "T000474": {
@@ -5554,12 +5554,12 @@
       "district": 35,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000582": {
@@ -5568,12 +5568,12 @@
       "district": 36,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "A000371": {
@@ -5582,12 +5582,12 @@
       "district": 33,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000623": {
@@ -5596,12 +5596,12 @@
       "district": 10,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "W000821": {
@@ -5610,12 +5610,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "H001072": {
@@ -5624,12 +5624,12 @@
       "district": 2,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "R000600": {
@@ -5645,12 +5645,12 @@
       "district": 6,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "P000608": {
@@ -5659,8 +5659,8 @@
       "district": 50,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5673,12 +5673,12 @@
       "district": 52,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "T000472": {
@@ -5687,12 +5687,12 @@
       "district": 39,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "R000599": {
@@ -5701,12 +5701,12 @@
       "district": 25,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "B001285": {
@@ -5715,12 +5715,12 @@
       "district": 26,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "V000129": {
@@ -5729,12 +5729,12 @@
       "district": 22,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "B001287": {
@@ -5743,8 +5743,8 @@
       "district": 6,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5757,12 +5757,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "G000559": {
@@ -5771,12 +5771,12 @@
       "district": 8,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001080": {
@@ -5785,12 +5785,12 @@
       "district": 28,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S001183": {
@@ -5799,12 +5799,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "G000565": {
@@ -5813,12 +5813,12 @@
       "district": 9,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000809": {
@@ -5827,12 +5827,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-03T10:11:00-05:00",
-        "vote_number": 339,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
-        "description": "HR 3495 \u2014 Passed",
-        "position": "Yea"
+        "description": "Passed",
+        "position": "Nay"
       }
     },
     "C001087": {
@@ -5841,12 +5841,12 @@
       "district": 1,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001185": {
@@ -5855,12 +5855,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001069": {
@@ -5869,12 +5869,12 @@
       "district": 2,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "H001047": {
@@ -5883,8 +5883,8 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -5897,12 +5897,12 @@
       "district": 5,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "M001163": {
@@ -5911,12 +5911,12 @@
       "district": 7,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "P000197": {
@@ -5925,12 +5925,12 @@
       "district": 11,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "T000460": {
@@ -5939,12 +5939,12 @@
       "district": 4,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000557": {
@@ -5953,12 +5953,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "S000344": {
@@ -5967,12 +5967,12 @@
       "district": 32,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "D000197": {
@@ -5981,12 +5981,12 @@
       "district": 1,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "A000055": {
@@ -5995,12 +5995,12 @@
       "district": 4,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "W000187": {
@@ -6009,12 +6009,12 @@
       "district": 43,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "C001059": {
@@ -6023,12 +6023,12 @@
       "district": 21,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "R000575": {
@@ -6037,12 +6037,12 @@
       "district": 3,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "S001156": {
@@ -6051,8 +6051,8 @@
       "district": 38,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -6065,11 +6065,11 @@
       "district": 48,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:42:00-05:00",
-        "vote_number": 345,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
-        "description": "Failed",
+        "description": "Passed",
         "position": "Nay"
       }
     },
@@ -6079,12 +6079,12 @@
       "district": 41,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     },
     "D000216": {
@@ -6093,12 +6093,12 @@
       "district": 3,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Nay"
+        "position": "Yea"
       }
     },
     "L000397": {
@@ -6107,8 +6107,8 @@
       "district": 18,
       "party": "D",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
@@ -6121,12 +6121,12 @@
       "district": 0,
       "party": "R",
       "last_vote": {
-        "date": "2026-12-09T17:49:00-05:00",
-        "vote_number": 346,
+        "date": "2026-12-10T17:38:00-05:00",
+        "vote_number": 354,
         "congress": 119,
         "session": 2,
         "description": "Passed",
-        "position": "Yea"
+        "position": "Nay"
       }
     }
   }
